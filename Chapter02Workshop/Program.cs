@@ -39,8 +39,13 @@ namespace ProductCalculatorWorkshop
                 discount = total * DiscountRate;
             }
 
-            Console.WriteLine($"total = {total}");
-            Console.WriteLine($"discount = {discount}");
+            decimal subtotal = total - discount;
+            decimal vat = subtotal * VatRate;
+            decimal netAmount = subtotal + vat;
+
+            Console.WriteLine($"subtotal = {subtotal}");
+            Console.WriteLine($"vat = {vat}");
+            Console.WriteLine($"netAmount = {netAmount}");
         }
     }
 }
