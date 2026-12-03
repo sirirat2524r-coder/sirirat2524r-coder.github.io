@@ -20,7 +20,17 @@ namespace ProductCalculatorWorkshop
             Console.Write("Quantity: ");
             string? quantityText = Console.ReadLine();
 
-            // TODO 4: Validation
+            bool validPrice = decimal.TryParse(
+                priceText, out decimal unitPrice);
+            bool validQuantity = int.TryParse(
+                quantityText, out int quantity);
+            if (string.IsNullOrWhiteSpace(productName)
+                || !validPrice || !validQuantity
+                || unitPrice < 0 || quantity <= 0)
+            {
+                Console.WriteLine("Invalid input.");
+                return;
+            }
 
             // TODO 5a: Total and discount
 
