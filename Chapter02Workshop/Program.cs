@@ -32,11 +32,15 @@ namespace ProductCalculatorWorkshop
                 return;
             }
 
-            // TODO 5a: Total and discount
+            decimal total = unitPrice * quantity;
+            decimal discount = 0m;
+            if (total >= MinimumDiscount)
+            {
+                discount = total * DiscountRate;
+            }
 
-            // TODO 5b: VAT and net amount
-
-            // TODO 6: Output
+            Console.WriteLine($"total = {total}");
+            Console.WriteLine($"discount = {discount}");
         }
     }
 }
