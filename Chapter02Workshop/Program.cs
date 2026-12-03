@@ -43,9 +43,14 @@ namespace ProductCalculatorWorkshop
             decimal vat = subtotal * VatRate;
             decimal netAmount = subtotal + vat;
 
-            Console.WriteLine($"subtotal = {subtotal}");
-            Console.WriteLine($"vat = {vat}");
-            Console.WriteLine($"netAmount = {netAmount}");
+            Console.WriteLine();
+            Console.WriteLine("=== Product Summary ===");
+            Console.WriteLine($"Product: {productName}");
+            Console.WriteLine($"Quantity: {quantity}");
+            Console.WriteLine($"Total: {total:N2}");
+            Console.WriteLine($"Discount: {discount:N2}");
+            Console.WriteLine($"VAT: {vat:N2}");
+            Console.WriteLine($"Net amount: {netAmount:N2}");
         }
     }
 }
