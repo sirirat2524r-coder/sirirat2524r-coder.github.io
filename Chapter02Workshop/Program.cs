@@ -13,34 +13,16 @@ namespace ProductCalculatorWorkshop
             const decimal DiscountRate = 0.10m;
             const decimal MinimumDiscount = 1000m;
 
-            Console.Write("Product name: ");
-            string? productName = Console.ReadLine();
-            Console.Write("Unit price: ");
-            string? priceText = Console.ReadLine();
-            Console.Write("Quantity: ");
-            string? quantityText = Console.ReadLine();
+            // TODO 1: Read product name
 
-            bool validPrice = decimal.TryParse(
-                priceText, out decimal unitPrice);
-            bool validQuantity = int.TryParse(
-                quantityText, out int quantity);
-            if (string.IsNullOrWhiteSpace(productName)
-                || !validPrice || !validQuantity
-                || unitPrice < 0 || quantity <= 0)
-            {
-                Console.WriteLine("Invalid input.");
-                return;
-            }
+            // TODO 2: Read unit price
 
-            decimal total = unitPrice * quantity;
-            decimal discount = 0m;
-            if (total >= MinimumDiscount)
-            {
-                discount = total * DiscountRate;
-            }
+            // TODO 3: Read quantity
 
-            Console.WriteLine($"total = {total}");
-            Console.WriteLine($"discount = {discount}");
+            // TODO 4: Validation
+
+            // TODO 5a: Total and discount
+
             // TODO 5b: VAT and net amount
 
             // TODO 6: Output
