@@ -13,11 +13,12 @@ namespace ProductCalculatorWorkshop
             const decimal DiscountRate = 0.10m;
             const decimal MinimumDiscount = 1000m;
 
-            // TODO 1: Read product name
-
-            // TODO 2: Read unit price
-
-            // TODO 3: Read quantity
+            Console.Write("Product name: ");
+            string? productName = Console.ReadLine();
+            Console.Write("Unit price: ");
+            string? priceText = Console.ReadLine();
+            Console.Write("Quantity: ");
+            string? quantityText = Console.ReadLine();
 
             // TODO 4: Validation
 
