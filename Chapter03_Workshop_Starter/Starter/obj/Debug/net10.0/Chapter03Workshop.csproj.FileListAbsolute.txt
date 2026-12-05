@@ -1,0 +1,16 @@
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\bin\Debug\net10.0\Chapter03Workshop.exe
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\bin\Debug\net10.0\Chapter03Workshop.deps.json
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\bin\Debug\net10.0\Chapter03Workshop.runtimeconfig.json
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\bin\Debug\net10.0\Chapter03Workshop.runtimeconfig.dev.json
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\bin\Debug\net10.0\Chapter03Workshop.dll
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\bin\Debug\net10.0\Chapter03Workshop.pdb
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\obj\Debug\net10.0\Chapter03Workshop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\obj\Debug\net10.0\Chapter03Workshop.AssemblyInfoInputs.cache
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\obj\Debug\net10.0\Chapter03Workshop.AssemblyInfo.cs
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\obj\Debug\net10.0\Chapter03Workshop.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\obj\Debug\net10.0\Chapter03Workshop.dll
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\obj\Debug\net10.0\refint\Chapter03Workshop.dll
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\obj\Debug\net10.0\Chapter03Workshop.pdb
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\obj\Debug\net10.0\Chapter03Workshop.genruntimeconfig.cache
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\obj\Debug\net10.0\ref\Chapter03Workshop.dll
+C:\Users\ASUS\Downloads\Chapter03_Workshop_Starter\Starter\obj\Debug\net10.0\Chapter0.55D560DD.Up2Date
