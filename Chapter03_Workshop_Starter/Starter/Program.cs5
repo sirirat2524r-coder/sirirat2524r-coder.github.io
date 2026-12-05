@@ -1,0 +1,24 @@
+using System;
+
+namespace Chapter03Workshop
+{
+    internal class Program
+    {
+        private static void Main(string[] args)
+        {
+Console.Write("Enter n (1-1000): ");
+int n = int.Parse(Console.ReadLine()!);
+if (n < 1 || n > 1000)
+{
+    Console.WriteLine("Invalid n");
+    return;
+}
+int total = 0;
+for (int i = 1; i <= n; i++)
+{
+    total = total + i;
+}
+Console.WriteLine($"Total: {total}");
+        }
+    }
+}
