@@ -1,0 +1,31 @@
+using System;
+
+namespace Chapter03Workshop
+{
+    internal class Program
+    {
+        private static void Main(string[] args)
+        {
+Console.Write("Purchase amount: ");
+decimal amount = decimal.Parse(Console.ReadLine()!);
+Console.Write("Member (Y/N): ");
+string? member = Console.ReadLine();
+bool isMember = member == "Y";
+decimal discount = 0;
+
+if (amount >= 0)
+{
+    if ((isMember && amount >= 1000) || amount >= 2000)
+    {
+        discount = amount * 0.10m;
+    }
+    Console.WriteLine($"Discount: {discount:F2}");
+    Console.WriteLine($"Net: {amount - discount:F2}");
+}
+else
+{
+    Console.WriteLine("Invalid amount");
+}
+        }
+    }
+}
