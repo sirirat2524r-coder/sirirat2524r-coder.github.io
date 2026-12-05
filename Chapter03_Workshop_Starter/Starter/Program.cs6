@@ -1,0 +1,25 @@
+using System;
+
+namespace Chapter03Workshop
+{
+    internal class Program
+    {
+        private static void Main(string[] args)
+        {
+int score;
+Console.Write("Score (0-100): ");
+string? input = Console.ReadLine();
+while (!int.TryParse(input, out score) ||
+       score < 0 || score > 100)
+{
+    if (input == null)
+    {
+        return;
+    }
+    Console.Write("Invalid; try again: ");
+    input = Console.ReadLine();
+}
+Console.WriteLine($"Accepted: {score}");
+        }
+    }
+}
