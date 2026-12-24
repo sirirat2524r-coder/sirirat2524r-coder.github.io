@@ -1,0 +1,16 @@
+C:\Users\ASUS\Downloads\Q\QQ\bin\Debug\net11.0\QQ.exe
+C:\Users\ASUS\Downloads\Q\QQ\bin\Debug\net11.0\QQ.deps.json
+C:\Users\ASUS\Downloads\Q\QQ\bin\Debug\net11.0\QQ.runtimeconfig.json
+C:\Users\ASUS\Downloads\Q\QQ\bin\Debug\net11.0\QQ.runtimeconfig.dev.json
+C:\Users\ASUS\Downloads\Q\QQ\bin\Debug\net11.0\QQ.dll
+C:\Users\ASUS\Downloads\Q\QQ\bin\Debug\net11.0\QQ.pdb
+C:\Users\ASUS\Downloads\Q\QQ\obj\Debug\net11.0\QQ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Downloads\Q\QQ\obj\Debug\net11.0\QQ.AssemblyInfoInputs.cache
+C:\Users\ASUS\Downloads\Q\QQ\obj\Debug\net11.0\QQ.AssemblyInfo.cs
+C:\Users\ASUS\Downloads\Q\QQ\obj\Debug\net11.0\QQ.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Downloads\Q\QQ\obj\Debug\net11.0\QQ.dll
+C:\Users\ASUS\Downloads\Q\QQ\obj\Debug\net11.0\refint\QQ.dll
+C:\Users\ASUS\Downloads\Q\QQ\obj\Debug\net11.0\QQ.pdb
+C:\Users\ASUS\Downloads\Q\QQ\obj\Debug\net11.0\QQ.genruntimeconfig.cache
+C:\Users\ASUS\Downloads\Q\QQ\obj\Debug\net11.0\ref\QQ.dll
+C:\Users\ASUS\Downloads\Q\QQ\obj\Debug\net11.0\QQ.csproj.Up2Date
